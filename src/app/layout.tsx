@@ -31,6 +31,7 @@ export default function RootLayout({
           {children}
         </main>
         <footer className="bg-slate-800 dark:bg-slate-950 text-slate-400 dark:text-slate-500 text-center p-4 text-sm mt-8 transition-colors duration-300">
+          <p className="mb-1"><a href="https://kaitoinoue0921.github.io/" className="underline underline-offset-4 hover:text-white">← 小さな実験室のトップへ</a></p>
           &copy; 2026 Tochigi Math Step-by-Step
         </footer>
       </body>
